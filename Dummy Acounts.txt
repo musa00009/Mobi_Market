@@ -1,0 +1,16 @@
+Buyer Portal
+
+Email: buyer@mobimarket.pk
+Password: buyer123
+
+
+Seller Portal
+
+Email: seller@mobimarket.pk
+Password: seller123
+
+
+Admin Portal
+
+Email: admin@mobimarket.pk
+Password: admin123

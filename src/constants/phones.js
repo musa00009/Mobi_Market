@@ -1,0 +1,30 @@
+export const ALL_PHONES = [
+  { id:1,  name:"iPhone 15 Pro Max",       brand:"Apple",   price:380000, priceF:"PKR 3,80,000", condition:"New",  rating:4.9, reviews:124, city:"Lahore",     seller:"Ahmed Ali",    verified:true,  tag:"HOT" },
+  { id:2,  name:"iPhone 14 Pro",            brand:"Apple",   price:280000, priceF:"PKR 2,80,000", condition:"Used", rating:4.7, reviews:89,  city:"Karachi",    seller:"Sara Khan",    verified:true,  tag:"" },
+  { id:3,  name:"Samsung Galaxy S24 Ultra", brand:"Samsung", price:295000, priceF:"PKR 2,95,000", condition:"New",  rating:4.8, reviews:201, city:"Islamabad",  seller:"Usman Tariq",  verified:true,  tag:"HOT" },
+  { id:4,  name:"Samsung Galaxy A55",       brand:"Samsung", price:72000,  priceF:"PKR 72,000",   condition:"New",  rating:4.5, reviews:67,  city:"Lahore",     seller:"Ali Raza",     verified:false, tag:"NEW" },
+  { id:5,  name:"Xiaomi 14 Ultra",          brand:"Xiaomi",  price:145000, priceF:"PKR 1,45,000", condition:"New",  rating:4.6, reviews:88,  city:"Faisalabad", seller:"Hassan Malik", verified:true,  tag:"" },
+  { id:6,  name:"Redmi Note 13 Pro",        brand:"Xiaomi",  price:55000,  priceF:"PKR 55,000",   condition:"Used", rating:4.3, reviews:43,  city:"Multan",     seller:"Bilal Ahmad",  verified:false, tag:"" },
+  { id:7,  name:"OnePlus 12 Pro",           brand:"OnePlus", price:165000, priceF:"PKR 1,65,000", condition:"New",  rating:4.7, reviews:112, city:"Karachi",    seller:"Zara Hussain", verified:true,  tag:"NEW" },
+  { id:8,  name:"Oppo Find X7 Ultra",       brand:"Oppo",    price:195000, priceF:"PKR 1,95,000", condition:"New",  rating:4.6, reviews:56,  city:"Lahore",     seller:"Imran Khan",   verified:true,  tag:"" },
+  { id:9,  name:"Vivo X100 Pro",            brand:"Vivo",    price:175000, priceF:"PKR 1,75,000", condition:"New",  rating:4.5, reviews:34,  city:"Rawalpindi", seller:"Nadia Mir",    verified:true,  tag:"" },
+  { id:10, name:"Realme GT 6 Pro",          brand:"Realme",  price:92000,  priceF:"PKR 92,000",   condition:"New",  rating:4.4, reviews:78,  city:"Peshawar",   seller:"Tariq Mehmood",verified:false, tag:"" },
+  { id:11, name:"Google Pixel 8 Pro",       brand:"Google",  price:215000, priceF:"PKR 2,15,000", condition:"New",  rating:4.8, reviews:45,  city:"Islamabad",  seller:"Faiza Iqbal",  verified:true,  tag:"" },
+  { id:12, name:"Nokia G42 5G",             brand:"Nokia",   price:35000,  priceF:"PKR 35,000",   condition:"Used", rating:4.0, reviews:29,  city:"Sialkot",    seller:"Shahid Rana",  verified:false, tag:"" },
+  { id:13, name:"iPhone 13",                brand:"Apple",   price:180000, priceF:"PKR 1,80,000", condition:"Used", rating:4.6, reviews:112, city:"Lahore",     seller:"Qasim Zafar",  verified:true,  tag:"" },
+  { id:14, name:"Samsung Galaxy Z Fold 5",  brand:"Samsung", price:420000, priceF:"PKR 4,20,000", condition:"New",  rating:4.8, reviews:84,  city:"Islamabad",  seller:"Ahsan Waqar",  verified:true,  tag:"HOT" },
+  { id:15, name:"Motorola Edge 40",         brand:"Motorola",price:95000,  priceF:"PKR 95,000",   condition:"New",  rating:4.4, reviews:31,  city:"Karachi",    seller:"Babar Azam",   verified:false, tag:"" },
+  { id:16, name:"Infinix Zero 30",          brand:"Infinix", price:65000,  priceF:"PKR 65,000",   condition:"New",  rating:4.2, reviews:50,  city:"Rawalpindi", seller:"Khurram Ali",  verified:false, tag:"NEW" },
+  { id:17, name:"Tecno Camon 20 Pro",       brand:"Tecno",   price:58000,  priceF:"PKR 58,000",   condition:"Used", rating:4.1, reviews:24,  city:"Multan",     seller:"Hamid Raza",   verified:false, tag:"" },
+  { id:18, name:"Nothing Phone (2)",        brand:"Nothing", price:150000, priceF:"PKR 1,50,000", condition:"New",  rating:4.7, reviews:198, city:"Lahore",     seller:"Saqib Shah",   verified:true,  tag:"" },
+  { id:19, name:"Sony Xperia 1 V",          brand:"Sony",    price:310000, priceF:"PKR 3,10,000", condition:"New",  rating:4.9, reviews:42,  city:"Islamabad",  seller:"Muneeb Tariq", verified:true,  tag:"" },
+  { id:20, name:"Asus ROG Phone 8",         brand:"Asus",    price:290000, priceF:"PKR 2,90,000", condition:"New",  rating:4.8, reviews:97,  city:"Karachi",    seller:"Zainab Malik", verified:true,  tag:"HOT" },
+  { id:21, name:"iPhone 12 Mini",           brand:"Apple",   price:110000, priceF:"PKR 1,10,000", condition:"Used", rating:4.5, reviews:182, city:"Sialkot",    seller:"Usman Ghani",  verified:false, tag:"" },
+  { id:22, name:"Samsung Galaxy A15",       brand:"Samsung", price:45000,  priceF:"PKR 45,000",   condition:"New",  rating:4.3, reviews:61,  city:"Peshawar",   seller:"Tariq Aziz",   verified:false, tag:"" },
+];
+
+export const HERO = [
+  { id:0, phone: ALL_PHONES[0], accent:"#7B6FFF", grad:"linear-gradient(145deg,#1a1040 0%,#0d0820 100%)" },
+  { id:1, phone: ALL_PHONES[2], accent:"#00D4FF", grad:"linear-gradient(145deg,#001828 0%,#000e18 100%)" },
+  { id:2, phone: ALL_PHONES[6], accent:"#FF4E6A", grad:"linear-gradient(145deg,#280010 0%,#100008 100%)" },
+];
